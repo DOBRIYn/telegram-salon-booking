@@ -1,0 +1,17 @@
+{
+  "name": "salon-booking-bot",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  "triggers": { "crons": ["* * * * *"] },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "salon-booking-bot",
+      "database_id": "a872bc0f-c3df-4825-af26-f47edc93993f",
+      "migrations_dir": "migrations"
+    }
+  ],
+  // Secrets, set with `wrangler secret put`: BOT_TOKEN, WEBHOOK_SECRET
+  "vars": { "CONTACT_URL": "https://t.me/DOBRIKn" }
+}
